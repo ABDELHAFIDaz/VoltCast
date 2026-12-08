@@ -5,13 +5,13 @@ i created a storage account with:
 - **Redundancy:** LRS.
 - **hierarchical namespace Enabled**.
 
-![](<storage_account.png>)
+![](<Pasted image 20261208121832.png>)
 
 ## landing & datalake Containers
 
 i added two containers inside the `storage account` **above**
 
-![](<two_containers.png>)
+![](<Pasted image 20261208121812.png>)
 
 
 ### Uploading the dataset into `landing>raw`
@@ -66,13 +66,13 @@ the output file is (datalake/raw/2026/11/27/)
 
 ### add the datalake container as datastore
 
-![](<Pasted image 20261127160523.png>)
+![](<Pasted image 20261208121915.png>)
 
 ## Compute cluster
 
 ![](<Pasted image 20261127161332.png>)
 
-![](<Pasted image 20261127161607.png>)
+![](<Pasted image 20261208121507.png>)
 
 ## Register dataset-electric.csv as electric_consumption_raw
 
@@ -80,3 +80,20 @@ the output file is (datalake/raw/2026/11/27/)
 
 ![](<Pasted image 20261127170603.png>)
 
+
+### full pipeline 
+
+![](<Pasted image 20261208002712.png>)
+
+
+![](<Pasted image 20261208003724.png>)
+
+![](<Pasted image 20261208004609.png>)
+
+### evaluation and scoring
+
+![](<Pasted image 20261208005148.png>)
+
+![](<Pasted image 20261208005904.png>)
+
+![](<Pasted image 20261208005801.png>)
